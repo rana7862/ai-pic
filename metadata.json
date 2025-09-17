@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Alchemist",
+  "description": "An AI-powered application that uses Gemini models to edit photos, enhance quality, and generate short videos based on text prompts. Features a curated repository of inspirational prompts to spark your creativity.",
+  "requestFramePermissions": []
+}
